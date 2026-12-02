@@ -54,7 +54,7 @@
 
 ## What I'm working on
 - Publishing sanitised PowerShell and KQL scripts built from real-world infrastructure work
-- Currently learning: Azure DevOps and cloud security
+- Currently learning: Cloud security
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/souvikdatta2027)
