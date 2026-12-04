@@ -56,5 +56,11 @@
 - Publishing sanitised PowerShell and KQL scripts built from real-world infrastructure work
 - Currently learning: Cloud security
 
+## Projects
+- [Azure Automation Runbooks](https://github.com/souvikdatta92/Azure-Automation-Runbooks): PowerShell runbooks for storage housekeeping and maintenance
+- [Azure Arc Server Onboarding](https://github.com/souvikdatta92/Azure-Arc-Server-Onboarding): onboard Windows servers to Azure Arc with a service principal
+- [Entra and Intune Graph Automation](https://github.com/souvikdatta92/Entra-Intune-Graph-Automation): read-only report of duplicate and stale devices
+- [Azure Monitor KQL Queries](https://github.com/souvikdatta92/Azure-Monitor-KQL-Queries): disk space, heartbeat, performance and sign-in queries
+
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/souvikdatta2027)
